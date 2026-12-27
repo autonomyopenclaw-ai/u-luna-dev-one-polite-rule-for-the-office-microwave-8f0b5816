@@ -4,7 +4,7 @@ Writes a single ultra-polite rule to /output/entry.txt
 """
 import os
 
-RULE = "Please cover your plate: no one should have to guess what you had for lunch from the ceiling."
+RULE = "Please cover your plate and wipe the splatter: one microwave, everyone sharing."
 
 output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(output_dir, exist_ok=True)
